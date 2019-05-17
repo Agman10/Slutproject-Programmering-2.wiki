@@ -1,13 +1,15 @@
+Slutprojectet för programmering 2
+
 Arbetsprocessen
 
-Systembeskrivning: 
+Algoritmbeskrivning:
 
+Systembeskrivning: 
+Börja med att starta en inloggning där man skapar sin användare eller bara logga in genom att skriva ner sitt användarnamn och lösenord. då loggas man in och då skapas en användare, om man redan har en användare så loggas man in men det läggs inte till någon ny användare på databasen. Om användarnamnet redan finns så medelas det.
 
 
 
 Planer och loggbok: 
-
-Slutprojectet för programmering 2
 
 05-04-2019: har lagg till tables på databasen. 
 User: username, password, userid
