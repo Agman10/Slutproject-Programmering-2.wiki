@@ -1,3 +1,13 @@
+Arbetsprocessen
+
+Systembeskrivning: 
+
+Discussion:
+
+Planer och loggbok: 
+
+
+
 Slutprojectet för programmering 2
 
 05-04-2019: har lagg till tables på databasen. 
