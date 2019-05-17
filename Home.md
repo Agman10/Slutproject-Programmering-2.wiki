@@ -2,11 +2,10 @@ Arbetsprocessen
 
 Systembeskrivning: 
 
-Discussion:
+
+
 
 Planer och loggbok: 
-
-
 
 Slutprojectet för programmering 2
 
@@ -19,3 +18,5 @@ Message: username, message
 19-04-2019 på table User så är username och password varchar(255). id är primary och typ är int(11). Extra är på auto_increment.
 
 26-04-2019 har laggt till server java fil och börjat proggrammera.
+
+Discussion:
