@@ -1,7 +1,7 @@
 Slutprojectet för programmering 2
 
 Arbetsprocessen:
-
+hittas i readme.md
 
 Algoritmbeskrivning:
 ska göras i draw.io
@@ -25,5 +25,7 @@ Message: username, message
 
 26-04-2019 har laggt till server java fil och börjat proggrammera.
 
-Discussion:
+Tester: gå in på min prggrameringsmapp och gå in på out > production > Slutproject Programmering 2 öppna 2 cmd och på ena så skrivs java Client och på andra java Server då kommer man kunna skriva ett medelande och sedan skicka till servern och då skriv den ut där.
 
+Discussion:
+Programmet blev inte hellt klart tyvär den skickar inte till databasen men det går att ta från på database.java
